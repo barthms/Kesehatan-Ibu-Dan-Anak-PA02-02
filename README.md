@@ -87,6 +87,15 @@ go run cmd/main.go
 
 Backend will run on `http://localhost:8080`
 
+### Akun Demo
+
+Gunakan akun berikut untuk mencoba aplikasi:
+
+| Role | Email | Password |
+| --- | --- | --- |
+| Ibu | `dame@gmail.com` | `dame@ibu2026` |
+| Kader | `siska@gmail.com` | `siska@kader2026` |
+
 ### 3. Setup Mobile App (Flutter)
 
 ```bash
