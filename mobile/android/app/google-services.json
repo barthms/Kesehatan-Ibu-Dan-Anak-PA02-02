@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "120006854123",
+    "project_id": "generasi-sehat",
+    "storage_bucket": "generasi-sehat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120006854123:android:38eb68d88a1bb8df4805ae",
+        "android_client_info": {
+          "package_name": "com.example.ta_pa2_pa3_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCeOhopv-A6duK1UZSQ0befOdvGDFVaSg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
